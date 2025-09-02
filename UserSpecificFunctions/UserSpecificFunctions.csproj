@@ -4,6 +4,7 @@
     <OutputType>Library</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
 	<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Version>1.0.2.0</Version>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <OutputPath>..\Release\</OutputPath>
@@ -16,33 +17,6 @@
     <PackageReference Include="JetBrains.Annotations" Version="11.0.0" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="Microsoft.Data.Sqlite">
-      <HintPath>..\References\Microsoft.Data.Sqlite.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="MySql.Data">
-      <HintPath>..\References\MySql.Data.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>..\References\Newtonsoft.Json.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="OTAPI">
-      <HintPath>..\References\OTAPI.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="OTAPI.Runtime">
-      <HintPath>..\References\OTAPI.Runtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="TerrariaServer">
-      <HintPath>..\References\TerrariaServer.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="TShockAPI">
-      <HintPath>..\References\TShockAPI.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
+    <PackageReference Include="TShock" Version="5.2.4" />
   </ItemGroup>
 </Project>

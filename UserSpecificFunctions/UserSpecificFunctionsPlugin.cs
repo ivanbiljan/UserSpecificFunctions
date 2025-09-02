@@ -3,7 +3,6 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using Microsoft.Xna.Framework;
-using Newtonsoft.Json;
 using Terraria;
 using Terraria.GameContent.NetModules;
 using Terraria.Localization;

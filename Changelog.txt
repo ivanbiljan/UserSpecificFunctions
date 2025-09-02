@@ -1,3 +1,7 @@
+Version 1.0.2.0: ~ACaiCat
+    Updates:
+        Update dependency TShock to 5.2.4
+
 Version 1.0.1.0: ~Simon311
 
 	Additions:
